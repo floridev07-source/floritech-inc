@@ -20,13 +20,15 @@ const destinations = [
 ];
 
 export function Partners() {
+  const rows = [partners.slice(0, 7), partners.slice(7)];
+  const partnerItem = (name: string, key: string) => {
+    const logo = partnerLogos[name];
+    return <li key={key}>{logo ? <img className={`partner-logo ${logo.treatment ? `partner-logo--${logo.treatment}` : ''}`} src={`/partners/${logo.file}`} alt={name} width={260} height={90} loading="lazy"/> : <span>{name}</span>}</li>;
+  };
   return <section id="partners" className="partners section-pad">
     <div className="section-label"><span>05 — OUR PARTNERS</span><span>SHARED AMBITION</span></div>
     <div className="community-heading"><h2>Progress is a<br/><em>shared pursuit.</em></h2><p>The partners in our universe.</p></div>
-    <ul className="partner-grid" aria-label="Our partners">{partners.map(name => {
-      const logo = partnerLogos[name];
-      return <li key={name}>{logo ? <img className={`partner-logo ${logo.treatment ? `partner-logo--${logo.treatment}` : ''}`} src={`/partners/${logo.file}`} alt={name} width={190} height={70} loading="lazy"/> : <span>{name}</span>}</li>;
-    })}</ul>
+    <div className="partner-marquee" aria-label="Our partners">{rows.map((row, index) => <div className={`partner-track partner-track--${index === 0 ? 'forward' : 'reverse'}`} key={index}><div className="partner-belt"><ul className="partner-copy">{row.map(name => partnerItem(name, name))}</ul><ul className="partner-copy" aria-hidden="true">{row.map(name => partnerItem(name, `${name}-copy`))}</ul></div></div>)}</div>
   </section>;
 }
 
