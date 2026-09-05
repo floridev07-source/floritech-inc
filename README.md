@@ -2,6 +2,8 @@
 
 Site de lancement Next.js / React / TypeScript, avec un noyau neuronal procédural Three.js. Direction issue de « Sites design premium » : univers connecté, noir et blanc, bleu d’activation discret, cinq mondes explorables et lancement le 7 juillet 2030.
 
+La composition immersive suit la référence fournie : titre à gauche et cerveau monumental à droite, neurones lumineux, parallaxe du pointeur, puis une scène épinglée au défilement qui transforme une étincelle en données, flux, cubes et cerveau. `app/transformation.tsx` contrôle cette progression et `app/immersive.css` définit la mise en scène. Le réseau utilise une répartition spatiale des voisins et des particules rendues par shader. Les cinq univers, le logo sans emoji et le contact hello@floritech-inc.com sont conservés. Aucun projet de démonstration n’est présenté comme une réalisation réelle.
+
 ## Développement
 
 `npm install` puis `npm run dev`. `npm run build` produit le site statique dans `out/`. `npm run typecheck` vérifie TypeScript.
