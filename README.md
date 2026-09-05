@@ -1,0 +1,21 @@
+# Floritech Inc.
+
+Site de lancement Next.js / React / TypeScript, avec un noyau neuronal procédural Three.js. Direction issue de « Sites design premium » : univers connecté, noir et blanc, bleu d’activation discret, cinq mondes explorables et lancement le 7 juillet 2030.
+
+## Développement
+
+`npm install` puis `npm run dev`. `npm run build` produit le site statique dans `out/`. `npm run typecheck` vérifie TypeScript.
+
+## Contenu
+
+Les textes et les cinq univers sont dans `app/experience.tsx`, la direction visuelle dans `app/globals.css`, la scène dans `app/neural-core.tsx`. Le compteur cible le 7 juillet 2030 à minuit, UTC+1 (Bénin), et reste à zéro après cette date. Les univers expriment des ambitions, pas des produits déjà lancés.
+
+Le symbole cerveau est une interprétation vectorielle provisoire du concept mentionné dans les échanges, à remplacer par le fichier officiel de la marque lorsqu’il sera disponible. Aucun lien social ou projet fictif. Contact repris du brief : info@floritech-inc.com.
+
+## Accessibilité et performance
+
+Navigation clavier des onglets (haut/bas, début/fin), liens d’ancrage, bouton pause, préférence de réduction des animations, suspension du rendu hors écran et dans les onglets masqués. Three.js est chargé côté client. Densité et résolution adaptées aux mobiles. Une composition orbitale CSS reste présente si WebGL n’est pas disponible. Les polices Google ont des alternatives système.
+
+## Validation
+
+Compilation et vérification TypeScript à exécuter après installation. Pas de test visuel navigateur réalisé sans demande explicite. Aucun formulaire serveur : le contact ouvre le client de messagerie du visiteur.
