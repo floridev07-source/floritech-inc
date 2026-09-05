@@ -23,8 +23,10 @@ Navigation clavier des onglets (haut/bas, début/fin), liens d’ancrage, bouton
 Compilation et vérification TypeScript à exécuter après installation. Pas de test visuel navigateur réalisé sans demande explicite. Aucun formulaire serveur : le contact ouvre le client de messagerie du visiteur.
 
 ## Partenaires, Summit et contact
-Les 13 partenaires sont affichés en monochrome : six logos officiels et sept noms en attendant les fichiers fournis par le propriétaire. Premier Summit au Sofitel Bénin du mercredi 7 au samedi 10 juillet 2032. Invitations bientôt disponibles. Destinations suivantes : Togo, Côte d’Ivoire, Sénégal, RDC (Kinshasa), Éthiopie, Afrique du Sud et Égypte, sans dates annoncées. Drapeaux locaux fournis par https://flagcdn.com (Flagpedia / Wikimedia Commons). Le lancement du site reste le 7 juillet 2030.
+Les 13 partenaires sont affichés en monochrome : huit logos officiels et cinq noms en attendant les fichiers fournis par le propriétaire. Premier Summit au Sofitel Bénin du mercredi 7 au samedi 10 juillet 2032. Invitations bientôt disponibles. Destinations suivantes : Togo, Côte d’Ivoire, Sénégal, RDC (Kinshasa), Éthiopie, Afrique du Sud et Égypte, sans dates annoncées. Drapeaux locaux fournis par https://flagcdn.com (Flagpedia / Wikimedia Commons). Le lancement du site reste le 7 juillet 2030.
 Le formulaire vérifie les champs et prépare un courriel : le visiteur doit l’envoyer depuis sa messagerie. Aucun envoi serveur ni inscription au Summit n’est simulé.
 
 ### Logos des partenaires
 Logos officiels intégrés : Wave (wave.com/img/nav-logo.png), Spotify (newsroom.spotify.com/media-kit/logo-and-brand-assets), Eranove (eranove.com), MStudio (mstudio.vc), Flutterwave (flutterwave.com/mw/press-kit) et Chariow (chariow.com/fr/about). Fichiers locaux dans public/partners ; variantes blanches officielles lorsqu’elles sont disponibles et affichage monochrome par CSS. Les autres partenaires gardent leur nom en attendant les fichiers fournis.
+
+Logos Itoju et LBASSUR récupérés respectivement sur https://itoju.lbassur.bj/images/logo.png et https://lbassur.bj/images/logo.jpg. Affichage monochrome, proportions conservées.
