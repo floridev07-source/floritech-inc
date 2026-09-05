@@ -20,3 +20,6 @@
 @keyframes partner-scroll{to{transform:translateX(-50%)}}
 @media(max-width:650px){.partner-marquee{margin-top:30px}.partner-copy li{width:230px;height:125px;padding:22px 30px}}
 @media(prefers-reduced-motion:reduce){.partner-track{overflow-x:auto}.partner-belt{animation:none}.partner-copy[aria-hidden="true"]{display:none}}
+.contact-form button:disabled{cursor:wait;opacity:.65}
+.form-trap{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.contact-layout .form-feedback--error{color:#ff9b9b}

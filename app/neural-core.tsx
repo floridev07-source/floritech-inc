@@ -18,7 +18,9 @@ export default function NeuralCore({ world, paused, hero = false }: { world: num
       const scene = new T.Scene();
       const camera = new T.PerspectiveCamera(38, 1, .1, 50);
       camera.position.z = 7.7;
-      const group = new T.Group(); scene.add(group);
+      const group = new T.Group();
+      if (hero) group.position.y = .12;
+      scene.add(group);
       const mobile = window.innerWidth < 700;
       const count = mobile ? 1500 : 3100;
       const positions = new Float32Array(count * 3);
@@ -89,7 +91,7 @@ export default function NeuralCore({ world, paused, hero = false }: { world: num
       const pointer = { x: 0, y: 0 };
       const move = (e: PointerEvent) => { const b = container.getBoundingClientRect(); pointer.x = Math.max(-.5, Math.min(.5, (e.clientX - b.left) / b.width - .5)); pointer.y = Math.max(-.5, Math.min(.5, (e.clientY - b.top) / b.height - .5)); };
       window.addEventListener('pointermove', move, { passive: true });
-      const resize = () => { const b = container.getBoundingClientRect(); renderer.setSize(b.width,b.height); camera.aspect=b.width/Math.max(1,b.height); camera.position.z=Math.max(5.2,7/camera.aspect); camera.updateProjectionMatrix(); uniforms.uScale.value=renderer.getPixelRatio(); };
+      const resize = () => { const b = container.getBoundingClientRect(); renderer.setSize(b.width,b.height); camera.aspect=b.width/Math.max(1,b.height); camera.position.z=hero?Math.max(5.8,7/camera.aspect):Math.max(5.2,7/camera.aspect); camera.updateProjectionMatrix(); uniforms.uScale.value=renderer.getPixelRatio(); };
       const observer = new ResizeObserver(resize); observer.observe(container); resize();
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
       let frame=0, last=0, time=0, visible=true, settled=false;
