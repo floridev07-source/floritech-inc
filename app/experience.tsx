@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
 import { BrainMark, Wordmark } from './brand';
 import Transformation from './transformation';
+import { Partners, Summit, Contact, SummitDestinations } from './community';
 const NeuralCore = dynamic(() => import('./neural-core'), { ssr: false });
 const worlds = [
   { name: 'Intelligence', tag: 'AI · Machine learning · Data', line: 'Where everything begins.', text: 'Intelligence is our starting point. We explore how data, learning and human ingenuity can become the foundation of more useful technology.', sub: 'THE NEURAL CORE', glyph: '◎' },
@@ -25,7 +26,7 @@ export default function Experience() {
   useEffect(() => { const media = window.matchMedia('(prefers-reduced-motion: reduce)'); setPaused(media.matches); const change = () => setPaused(media.matches); media.addEventListener('change', change); return () => media.removeEventListener('change', change); }, []);
   return <>
     <a className="skip-link" href="#universe">Skip to our universe</a>
-    <header className="header"><a href="#home" className="wordmark" aria-label="Floritech Inc. home"><Wordmark/></a><nav aria-label="Main navigation"><a href="#universe">Our universe <span>↗</span></a><a href="#vision">The vision</a><a href="#future" className="nav-contact">Let’s connect <span>↗</span></a></nav></header>
+    <header className="header"><a href="#home" className="wordmark" aria-label="Floritech Inc. home"><Wordmark/></a><nav aria-label="Main navigation"><a href="#universe">Our universe <span>↗</span></a><a href="#vision">The vision</a><a href="#summit">Summit</a><a href="#contact" className="nav-contact">Let’s connect <span>↗</span></a></nav></header>
     <main>
       <section id="home" className="hero">
         <div className="hero-top"><span className="eyebrow"><i className="status-dot"/> A LIVING TECHNOLOGY UNIVERSE</span><span className="hero-edition">EST. TOMORROW — 07.07.2030</span></div>
@@ -42,6 +43,6 @@ export default function Experience() {
       </section>
       <section className="connection section-pad"><div className="section-label"><span>03 — THE CONNECTION</span><span>BEYOND BOUNDARIES</span></div><div className="connection-layout"><div><h2>Nothing exists<br/>in <em>isolation.</em></h2><p>Intelligence informs energy. Software connects care. Education empowers the people behind it all.</p><p className="muted">Different expressions of the same idea:<br/>technology should move humanity forward.</p></div><div className="constellation" aria-label="Intelligence connects Energy, Health, Software and Academy"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><span className="constellation-core"><BrainMark/><small>INTELLIGENCE</small></span><span className="node n1">ENERGY</span><span className="node n2">HEALTH</span><span className="node n3">SOFTWARE</span><span className="node n4">ACADEMY</span></div></div></section>
       <section id="future" className="future section-pad"><div className="section-label"><span>04 — THE NEXT CHAPTER</span><span><i className="status-dot"/> IN THE MAKING</span></div><h2>The future is not predicted.<br/>It is <em>engineered.</em></h2><div className="launch-row"><div><span className="eyebrow">OUR NEXT ERA BEGINS</span><p className="launch-date">07.07.2030</p></div><Countdown/></div><div className="contact-row"><p>A shared vision starts with a conversation.</p><a href="mailto:hello@floritech-inc.com">Let’s shape what comes next <span>↗</span></a></div></section>
-    </main><footer><a href="#home" className="wordmark" aria-label="Floritech Inc. home"><Wordmark/></a><span>© {new Date().getFullYear()} Floritech Inc.</span><a href="mailto:hello@floritech-inc.com">hello@floritech-inc.com ↗</a><a href="#home">Back to the core ↑</a></footer>
+    <Partners/><Summit/><Contact/><SummitDestinations/></main><footer><a href="#home" className="wordmark" aria-label="Floritech Inc. home"><Wordmark/></a><span>© {new Date().getFullYear()} Floritech Inc.</span><a href="mailto:hello@floritech-inc.com">hello@floritech-inc.com ↗</a><a href="#home">Back to the core ↑</a></footer>
   </>;
 }

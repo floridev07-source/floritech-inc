@@ -21,3 +21,7 @@ Navigation clavier des onglets (haut/bas, début/fin), liens d’ancrage, bouton
 ## Validation
 
 Compilation et vérification TypeScript à exécuter après installation. Pas de test visuel navigateur réalisé sans demande explicite. Aucun formulaire serveur : le contact ouvre le client de messagerie du visiteur.
+
+## Partenaires, Summit et contact
+Les 13 partenaires sont affichés en texte monochrome en attendant les logos officiels fournis par le propriétaire. Premier Summit au Sofitel Bénin du mercredi 7 au samedi 10 juillet 2032. Invitations bientôt disponibles. Destinations suivantes : Togo, Côte d’Ivoire, Sénégal, RDC (Kinshasa), Éthiopie, Afrique du Sud et Égypte, sans dates annoncées. Drapeaux locaux fournis par https://flagcdn.com (Flagpedia / Wikimedia Commons). Le lancement du site reste le 7 juillet 2030.
+Le formulaire vérifie les champs et prépare un courriel : le visiteur doit l’envoyer depuis sa messagerie. Aucun envoi serveur ni inscription au Summit n’est simulé.
