@@ -3,6 +3,14 @@
 import { useState, type FormEvent } from 'react';
 
 const partners = ['LBASSUR', 'ACAB', 'Chariow', 'Spotify', 'Eranove', 'Wave', 'Flutterwave', 'MStudio', 'Itoju', 'Cookinito', 'Floritech Foundation', 'Memoria', 'Force-Citoyenne'];
+const partnerLogos: Record<string, { file: string; treatment?: string }> = {
+  Chariow: { file: 'chariow.svg', treatment: 'grayscale' },
+  Spotify: { file: 'spotify.png' },
+  Eranove: { file: 'eranove.svg', treatment: 'white' },
+  Wave: { file: 'wave.png', treatment: 'inverse' },
+  Flutterwave: { file: 'flutterwave.svg' },
+  MStudio: { file: 'mstudio.png', treatment: 'grayscale' },
+};
 const destinations = [
   ['bj', 'Benin'], ['tg', 'Togo'], ['ci', 'Côte d’Ivoire'], ['sn', 'Senegal'],
   ['cd', 'DR Congo · Kinshasa'], ['et', 'Ethiopia'], ['za', 'South Africa'], ['eg', 'Egypt'],
@@ -12,7 +20,10 @@ export function Partners() {
   return <section id="partners" className="partners section-pad">
     <div className="section-label"><span>05 — OUR PARTNERS</span><span>SHARED AMBITION</span></div>
     <div className="community-heading"><h2>Progress is a<br/><em>shared pursuit.</em></h2><p>The partners in our universe.</p></div>
-    <ul className="partner-grid" aria-label="Our partners">{partners.map(name => <li key={name}><span>{name}</span></li>)}</ul>
+    <ul className="partner-grid" aria-label="Our partners">{partners.map(name => {
+      const logo = partnerLogos[name];
+      return <li key={name}>{logo ? <img className={`partner-logo ${logo.treatment ? `partner-logo--${logo.treatment}` : ''}`} src={`/partners/${logo.file}`} alt={name} width={190} height={70} loading="lazy"/> : <span>{name}</span>}</li>;
+    })}</ul>
   </section>;
 }
 
