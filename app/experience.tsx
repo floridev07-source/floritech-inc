@@ -29,7 +29,7 @@ export default function Experience() {
     <header className="header"><a href="#home" className="wordmark" aria-label="Floritech Inc. home"><Wordmark/></a><nav aria-label="Main navigation"><a href="#universe">Our universe <span>↗</span></a><a href="#vision">The vision</a><a href="#summit">Summit</a><a href="#contact" className="nav-contact">Let’s connect <span>↗</span></a></nav></header>
     <main>
       <section id="home" className="hero">
-        <div className="hero-top"><span className="eyebrow"><i className="status-dot"/> A LIVING TECHNOLOGY UNIVERSE</span><span className="hero-edition">EST. TOMORROW — 07.07.2030</span></div>
+        <div className="hero-top"><span className="eyebrow"><i className="status-dot"/> PROMOTE THE BEST OF TECHNOLOGY INNOVATION</span><span className="hero-edition">EST. TOMORROW — 07.07.2030</span></div>
         <div className="hero-art"><NeuralCore world={0} paused={paused} hero/></div>
         <div className="orbital-label label-left"><span>01 / THE ORIGIN</span><span className="fine-line"/>NEURAL CORE</div>
         <div className="orbital-label label-right"><span>INTELLIGENCE</span><span className="fine-line"/>IN CONSTANT EVOLUTION</div>
