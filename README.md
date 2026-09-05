@@ -10,7 +10,7 @@ Site de lancement Next.js / React / TypeScript, avec un noyau neuronal procédur
 
 Les textes et les cinq univers sont dans `app/experience.tsx`, la direction visuelle dans `app/globals.css`, la scène dans `app/neural-core.tsx`. Le compteur cible le 7 juillet 2030 à minuit, UTC+1 (Bénin), et reste à zéro après cette date. Les univers expriment des ambitions, pas des produits déjà lancés.
 
-Le symbole cerveau est une interprétation vectorielle provisoire du concept mentionné dans les échanges, à remplacer par le fichier officiel de la marque lorsqu’il sera disponible. Aucun lien social ou projet fictif. Contact repris du brief : hello@floritech-inc.com.
+Le logo vectoriel dans `app/brand.tsx` reprend la direction retenue : lettres minuscules arrondies, cerveau à la place du « o », suffixe « -inc » dans le même dessin et sans emoji. Ses lettres sont tracées en SVG pour rester identiques sans dépendre d’une police distante. Le symbole est repris dans la constellation et le favicon. Aucun lien social ou projet fictif. Contact : hello@floritech-inc.com.
 
 ## Accessibilité et performance
 
