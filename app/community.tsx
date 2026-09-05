@@ -5,6 +5,7 @@ import { useState, type FormEvent } from 'react';
 const partners = ['LBASSUR', 'ACAB', 'Chariow', 'Spotify', 'Eranove', 'Wave', 'Flutterwave', 'MStudio', 'Itoju', 'Cookinito', 'Floritech Foundation', 'Memoria', 'Force-Citoyenne'];
 const partnerLogos: Record<string, { file: string; treatment?: string }> = {
   LBASSUR: { file: 'lbassur.jpg', treatment: 'lbassur' },
+  ACAB: { file: 'acab.png', treatment: 'acab' },
   Itoju: { file: 'itoju.png', treatment: 'itoju' },
   Chariow: { file: 'chariow.svg', treatment: 'grayscale' },
   Spotify: { file: 'spotify.png' },

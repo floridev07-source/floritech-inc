@@ -29,4 +29,4 @@ Le formulaire vérifie les champs et prépare un courriel : le visiteur doit l�
 ### Logos des partenaires
 Logos officiels intégrés : Wave (wave.com/img/nav-logo.png), Spotify (newsroom.spotify.com/media-kit/logo-and-brand-assets), Eranove (eranove.com), MStudio (mstudio.vc), Flutterwave (flutterwave.com/mw/press-kit) et Chariow (chariow.com/fr/about). Fichiers locaux dans public/partners ; variantes blanches officielles lorsqu’elles sont disponibles et affichage monochrome par CSS. Les autres partenaires gardent leur nom en attendant les fichiers fournis.
 
-Logos Itoju et LBASSUR récupérés respectivement sur https://itoju.lbassur.bj/images/logo.png et https://lbassur.bj/images/logo.jpg. Affichage monochrome, proportions conservées.
+Logos Itoju, LBASSUR et ACAB récupérés respectivement sur https://itoju.lbassur.bj/images/logo.png, https://lbassur.bj/images/logo.jpg et https://acab.bj/logo-white.png. Affichage monochrome, proportions conservées.
