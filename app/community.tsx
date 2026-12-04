@@ -3,7 +3,7 @@
 import { useState, type FormEvent } from 'react';
 import { CONTACT_EMAIL, PARTNERS, SUMMIT_2032, SUMMIT_DESTINATIONS } from './seo-data';
 
-const partnerLogos: Record<string, { file: string; treatment?: string }> = {
+export const partnerLogos: Record<string, { file: string; treatment?: string }> = {
   LBASSUR: { file: 'lbassur.jpg', treatment: 'lbassur' },
   ACAB: { file: 'acab.png', treatment: 'acab' },
   Itoju: { file: 'itoju.png', treatment: 'itoju' },

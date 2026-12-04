@@ -1,6 +1,7 @@
 import {
   CONTACT_EMAIL,
   FAQ_ITEMS,
+  GOOGLE_BUSINESS_URL,
   PARTNERS,
   SITE_DESCRIPTION,
   SITE_NAME,
@@ -13,21 +14,31 @@ import {
 } from './seo-data';
 
 export default function StructuredData() {
+  const facebookUrl = process.env.NEXT_PUBLIC_FACEBOOK_URL?.trim();
+  const googleBusinessUrl = process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_URL?.trim() || GOOGLE_BUSINESS_URL;
+  const sameAs = [googleBusinessUrl, facebookUrl].filter((value): value is string => Boolean(value));
+
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Organization',
+        '@type': ['Organization', 'LocalBusiness'],
         '@id': `${SITE_URL}/#organization`,
         name: SITE_NAME,
+        alternateName: ['Floritech', 'floritech-inc'],
         url: SITE_URL,
         slogan: SITE_TAGLINE,
         description: SITE_DESCRIPTION,
         email: CONTACT_EMAIL,
+        sameAs,
+        hasMap: googleBusinessUrl,
         logo: {
           '@type': 'ImageObject',
-          url: `${SITE_URL}/icon.svg`,
+          url: `${SITE_URL}/floritech-logo.png`,
+          width: 512,
+          height: 512,
         },
+        image: `${SITE_URL}/opengraph-image`,
         address: {
           '@type': 'PostalAddress',
           addressLocality: SUMMIT_2032.city,
@@ -41,6 +52,12 @@ export default function StructuredData() {
           { '@type': 'Place', name: 'Worldwide' },
         ],
         knowsAbout: [
+          'Information Technology',
+          'IT Solutions',
+          'Informatique',
+          'Software Engineering',
+          'Software Development',
+          'Logiciel',
           'Artificial Intelligence',
           'Machine Learning',
           'Data Engineering',
@@ -67,6 +84,7 @@ export default function StructuredData() {
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
         name: SITE_NAME,
+        alternateName: 'Floritech',
         description: SITE_DESCRIPTION,
         inLanguage: 'en',
         publisher: { '@id': `${SITE_URL}/#organization` },

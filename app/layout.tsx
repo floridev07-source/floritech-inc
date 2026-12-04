@@ -2,7 +2,12 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import './immersive.css';
 import './community.css';
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_TITLE, SITE_URL } from './seo-data';
+import './subpages.css';
+import { CONTACT_EMAIL, SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_TITLE, SITE_URL } from './seo-data';
+
+const facebookAppId = process.env.NEXT_PUBLIC_FACEBOOK_APP_ID?.trim();
+const metaDomainVerification = process.env.NEXT_PUBLIC_META_DOMAIN_VERIFICATION?.trim();
+const googleSiteVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -20,13 +25,21 @@ export const metadata: Metadata = {
     'Floritech Inc.',
     'Floritech',
     'Promote the Best of Technology Innovation',
+    'IT',
+    'Information Technology',
+    'Informatique',
+    'IT Solutions',
+    'Software',
+    'Logiciel',
+    'Développement logiciel',
+    'Software Engineering',
+    'Software Infrastructure',
     'Artificial Intelligence',
     'Machine Learning',
     'Smart Energy',
     'Renewable Energy',
     'Digital Health',
     'Connected Care',
-    'Software Infrastructure',
     'Floritech Academy',
     'Technology Education',
     'Floritech Summit',
@@ -60,23 +73,31 @@ export const metadata: Metadata = {
   openGraph: {
     title: SITE_TITLE,
     description:
-      'Intelligence, energy, health, software and education in one connected technology universe. Launching July 7, 2030 · Floritech Summit Benin, July 2032.',
+      'IT, software engineering (logiciel), artificial intelligence, clean energy, digital health and education in one connected technology universe. Launching July 7, 2030 · Floritech Summit Benin, July 2032.',
     url: SITE_URL,
     siteName: SITE_NAME,
     locale: 'en_US',
+    alternateLocale: ['fr_FR'],
+    emails: [CONTACT_EMAIL],
+    countryName: 'Benin',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: SITE_TITLE,
     description:
-      'Intelligence, energy, health, software and education in one connected technology universe. Launching 07.07.2030.',
+      'IT, software, intelligence, energy, health and education in one connected technology universe. Launching 07.07.2030.',
   },
+  ...(facebookAppId ? { facebook: { appId: facebookAppId } } : {}),
+  ...(googleSiteVerification ? { verification: { google: googleSiteVerification } } : {}),
   other: {
     'geo.region': 'BJ',
     'geo.placename': 'Cotonou, Benin',
     'DC.title': SITE_TITLE,
     'DC.subject': SITE_TAGLINE,
+    ...(metaDomainVerification
+      ? { 'facebook-domain-verification': metaDomainVerification }
+      : {}),
   },
 };
 

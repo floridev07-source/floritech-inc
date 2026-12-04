@@ -1,10 +1,11 @@
 # Floritech Inc.
 
-> Promote the Best of Technology Innovation — Floritech Inc. connects Artificial Intelligence, Clean Energy, Digital Health, Software Infrastructure, and Technology Education into one interconnected universe launching on July 7, 2030, anchored by the inaugural Floritech Summit in Cotonou, Benin in July 2032.
+> Promote the Best of Technology Innovation — Floritech Inc. connects Information Technology (IT), software engineering (logiciel), Artificial Intelligence, Clean Energy, Digital Health, and Technology Education into one interconnected universe launching on July 7, 2030, anchored by the inaugural Floritech Summit in Cotonou, Benin in July 2032.
 
 ## Key Facts
 
 - **Official Website**: https://floritech-inc.com
+- **Google Business Profile**: https://g.page/r/CS29jVp5hPxfEBI/review
 - **Official Slogan**: Promote the Best of Technology Innovation
 - **Official Contact**: hello@floritech-inc.com
 - **Scheduled Launch Date**: July 7, 2030 at 00:00 UTC+1 (Benin time)
@@ -46,6 +47,15 @@ Inquiries can be submitted via https://floritech-inc.com/#contact or emailed to 
 - A project
 - Floritech Summit
 - Press & media
+
+## Pages
+
+- [Home](https://floritech-inc.com): Main interactive experience, launch countdown, philosophy, five worlds, Floritech Summit, partners, and contact.
+- [Vision](https://floritech-inc.com/vision): Philosophy connecting disciplines, the 5-stage transformation sequence (Idea to Intelligence), and the July 7, 2030 launch target.
+- [Our Universe](https://floritech-inc.com/universe): Detailed directory of the five interconnected worlds — Intelligence, Energy, Health, Software, and Floritech Academy.
+- [Floritech Summit](https://floritech-inc.com/summit): Inaugural edition at Sofitel Cotonou Marina Hotel & Spa (July 7–10, 2032) and planned African destinations.
+- [Partners](https://floritech-inc.com/partners): Ecosystem directory of the 13 partners in the Floritech universe.
+- [Contact](https://floritech-inc.com/contact): Direct contact options and inquiry form for partnerships, projects, Summit, and press & media.
 
 ## Extended Context
 

@@ -3,8 +3,9 @@ export const SITE_NAME = 'Floritech Inc.';
 export const SITE_TAGLINE = 'Promote the Best of Technology Innovation';
 export const SITE_TITLE = `${SITE_NAME} — ${SITE_TAGLINE}`;
 export const SITE_DESCRIPTION =
-  'Promote the Best of Technology Innovation. Floritech Inc. connects artificial intelligence, clean energy, digital health, software systems and education — launching July 7, 2030, with the first Floritech Summit in Cotonou, Benin in July 2032.';
+  'Promote the Best of Technology Innovation. Floritech Inc. connects IT, software engineering, artificial intelligence, clean energy, digital health and education — launching July 7, 2030, with the first Floritech Summit in Cotonou, Benin in July 2032.';
 export const CONTACT_EMAIL = 'hello@floritech-inc.com';
+export const GOOGLE_BUSINESS_URL = 'https://g.page/r/CS29jVp5hPxfEBI/review';
 export const LAUNCH_ISO = '2030-07-07T00:00:00+01:00';
 
 export const WORLDS = [

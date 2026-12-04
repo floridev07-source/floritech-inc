@@ -81,4 +81,15 @@ A: From Wednesday, July 7 to Saturday, July 10, 2032 at Sofitel Cotonou Marina H
 A: After Benin, planned destinations across Africa are Togo, Côte d’Ivoire, Senegal, DR Congo (Kinshasa), Ethiopia, South Africa, and Egypt.
 
 **Q: How can I contact Floritech Inc.?**
-A: Email hello@floritech-inc.com or use the contact form at https://floritech-inc.com/#contact for general enquiries, partnerships, projects, Floritech Summit questions, or press & media.
+A: Email hello@floritech-inc.com or use the contact form at https://floritech-inc.com/contact (or https://floritech-inc.com/#contact) for general enquiries, partnerships, projects, Floritech Summit questions, or press & media.
+
+## 6. Site Pages & Canonical URLs
+
+- **Home**: https://floritech-inc.com
+- **Vision & Philosophy**: https://floritech-inc.com/vision
+- **Our Universe (Five Worlds)**: https://floritech-inc.com/universe
+- **Floritech Summit 2032**: https://floritech-inc.com/summit
+- **Partners & Ecosystem**: https://floritech-inc.com/partners
+- **Contact**: https://floritech-inc.com/contact
+- **XML Sitemap**: https://floritech-inc.com/sitemap.xml
+- **AI Summary**: https://floritech-inc.com/llms.txt

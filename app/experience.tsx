@@ -1,10 +1,12 @@
 'use client';
 import { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
+import Link from 'next/link';
 import { BrainMark, Wordmark } from './brand';
 import Transformation from './transformation';
 import { Partners, Summit, Contact, SummitDestinations } from './community';
 import { CONTACT_EMAIL, LAUNCH_ISO, WORLDS } from './seo-data';
+import { SUBPAGE_LINKS } from './subpage-shell';
 
 const NeuralCore = dynamic(() => import('./neural-core'), { ssr: false });
 const launch = Date.parse(LAUNCH_ISO);
@@ -38,6 +40,6 @@ export default function Experience() {
       </section>
       <section className="connection section-pad" aria-labelledby="connection-title"><div className="section-label"><span>03 — THE CONNECTION</span><span>BEYOND BOUNDARIES</span></div><div className="connection-layout"><div><h2 id="connection-title">Nothing exists<br/>in <em>isolation.</em></h2><p>Intelligence informs energy. Software connects care. Education empowers the people behind it all.</p><p className="muted">Different expressions of the same idea:<br/>technology should move humanity forward.</p></div><div className="constellation" aria-label="Intelligence connects Energy, Health, Software and Academy"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><span className="constellation-core"><BrainMark/><small>INTELLIGENCE</small></span><span className="node n1">ENERGY</span><span className="node n2">HEALTH</span><span className="node n3">SOFTWARE</span><span className="node n4">ACADEMY</span></div></div></section>
       <section id="future" className="future section-pad" aria-labelledby="future-title"><div className="section-label"><span>04 — THE NEXT CHAPTER</span><span><i className="status-dot"/> IN THE MAKING</span></div><h2 id="future-title">The future is not predicted.<br/>It is <em>engineered.</em></h2><div className="launch-row"><div><span className="eyebrow">OUR NEXT ERA BEGINS</span><p className="launch-date"><time dateTime="2030-07-07">07.07.2030</time></p></div><Countdown/></div><div className="contact-row"><p>A shared vision starts with a conversation.</p><a href={`mailto:${CONTACT_EMAIL}`}>Let’s shape what comes next <span>↗</span></a></div></section>
-    <Partners/><Summit/><Contact/><SummitDestinations/></main><footer><a href="#home" className="wordmark" aria-label="Floritech Inc. home"><Wordmark/></a><span>© {new Date().getFullYear()} Floritech Inc.</span><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL} ↗</a><a href="#home">Back to the core ↑</a></footer>
+    <Partners/><Summit/><Contact/><SummitDestinations/></main><footer className="site-footer"><div className="footer-top"><a href="#home" className="wordmark" aria-label="Floritech Inc. home"><Wordmark/></a><nav className="footer-links" aria-label="Site pages">{SUBPAGE_LINKS.map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}</nav></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Floritech Inc.</span><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL} ↗</a><a href="#home">Back to the core ↑</a></div></footer>
   </>;
 }
