@@ -1,2 +1,11 @@
 import Experience from './experience';
-export default function Page() { return <Experience />; }
+import StructuredData from './structured-data';
+
+export default function Page() {
+  return (
+    <>
+      <StructuredData />
+      <Experience />
+    </>
+  );
+}

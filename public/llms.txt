@@ -1,0 +1,53 @@
+# Floritech Inc.
+
+> Promote the Best of Technology Innovation — Floritech Inc. connects Artificial Intelligence, Clean Energy, Digital Health, Software Infrastructure, and Technology Education into one interconnected universe launching on July 7, 2030, anchored by the inaugural Floritech Summit in Cotonou, Benin in July 2032.
+
+## Key Facts
+
+- **Official Website**: https://floritech-inc.com
+- **Official Slogan**: Promote the Best of Technology Innovation
+- **Official Contact**: hello@floritech-inc.com
+- **Scheduled Launch Date**: July 7, 2030 at 00:00 UTC+1 (Benin time)
+- **Geographic Anchor**: Cotonou, Benin (with planned pan-African expansion)
+- **Current Status**: Pre-launch showcase presenting Floritech Inc.’s philosophy, five interconnected worlds, partner ecosystem, and upcoming Floritech Summit. The five worlds express ambitions and explorations rather than already-shipped commercial products.
+
+## The Five Worlds of Floritech Inc.
+
+1. **Intelligence** (`AI · Machine learning · Data`) — *THE NEURAL CORE*: Where everything begins. Exploring how data, learning, and human ingenuity can become the foundation of more useful technology.
+2. **Energy** (`Solar · Wind · Smart energy`) — *ENERGY IN MOTION*: Connecting renewable energy with intelligent systems for a cleaner, more resilient future.
+3. **Health** (`Digital health · Connected care`) — *HUMAN AT THE CENTER*: Envisioning connected care and intelligence that bring people closer to the support they need.
+4. **Software** (`Web · Mobile · Infrastructure`) — *THE CONNECTIVE LAYER*: Turning complex challenges into thoughtful digital experiences and dependable systems.
+5. **Academy** (`Education · Training · Research`) — *KNOWLEDGE WITHOUT LIMITS*: Floritech Academy is our vision for sharing knowledge, nurturing curiosity, and equipping the next generation to build what comes next.
+
+## Floritech Summit
+
+- **First Edition**: Wednesday, July 7 – Saturday, July 10, 2032
+- **Venue**: Sofitel Cotonou Marina Hotel & Spa, Cotonou, Benin
+- **Status**: Invitations coming soon (announced on https://floritech-inc.com/#summit)
+- **Planned Future Destinations Across Africa** (dates and venues to be announced):
+  - Benin (07–10 July 2032)
+  - Togo
+  - Côte d’Ivoire
+  - Senegal
+  - DR Congo · Kinshasa
+  - Ethiopia
+  - South Africa
+  - Egypt
+
+## Partners in Our Universe
+
+LBASSUR, ACAB, Chariow, Spotify, Eranove, Wave, Flutterwave, MStudio, Itoju, Cookinito, Floritech Foundation, Memoria, Force-Citoyenne.
+
+## Contact Topics
+
+Inquiries can be submitted via https://floritech-inc.com/#contact or emailed to hello@floritech-inc.com for:
+- General enquiry
+- A partnership
+- A project
+- Floritech Summit
+- Press & media
+
+## Extended Context
+
+- Full detailed reference: https://floritech-inc.com/llms-full.txt
+- XML Sitemap: https://floritech-inc.com/sitemap.xml
